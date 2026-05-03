@@ -4,10 +4,10 @@ import TipForm from '@/components/TipForm'
 
 export default function Home() {
   return (
-    <main className="w-full flex flex-col items-center justify-center">
+    <main className="mx-auto max-w-7xl flex flex-col items-center justify-center">
       <AppLogo />
 
-      <div className="bg-white w-full rounded-t-xl p-8">
+      <div className="bg-white w-full rounded-xl p-8 lg:grid lg:grid-cols-2 lg:gap-8 shadow-2xl">
         <TipForm />
         <SharingResult />
       </div>
